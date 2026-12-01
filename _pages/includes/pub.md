@@ -44,7 +44,7 @@
 
 [**Enhancing Irregular Time Series Forecasting with Continuous-Time Modeling Framework**](https://arxiv.org/pdf/2607.28035)
 
-🧑‍💻 Tianen Shen, Zhengyu Li, Yutong Li, Xiangfei Qiu, **Xingjian Wu**, Bin Yang, Jilin Hu
+🧑‍💻 Tianen Shen, Zhengyu Li, Yutong Li, Xiangfei Qiu, **Xingjian Wu**, Bin Yang, Jilin Hu#
 
 🏛️ Association for the Advancement of Artificial Intelligence Conference on Artificial Intelligence **(AAAI)**, 2027. <font color="red">CCF A</font>.
 
