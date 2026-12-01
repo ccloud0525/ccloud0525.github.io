@@ -11,6 +11,48 @@
 
 <div class="publication-list" data-publication-list role="region" aria-labelledby="accepted-papers" tabindex="0">
 
+<div class='paper-box' data-tags='LLMs and Agents|CCF A|First/Co-first'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/pub/crpo.png' alt="CRPO algorithm pipeline" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**Contrastive Reinforced Policy Optimization via Privileged Self-Distillation**](https://arxiv.org/pdf/2607.28026)
+
+🧑‍💻 **Xingjian Wu**\*, Junlin Liu\*, Xingchen Liu\*, Xuhang Zhu, Jianing Wang, Linsen Guo#, Xiaoyu Li, Xuezhi Cao, Xunliang Cai
+
+🏛️ Association for the Advancement of Artificial Intelligence Conference on Artificial Intelligence **(AAAI)**, 2027. <font color="red">CCF A</font>.
+
+[[Paper]](https://arxiv.org/pdf/2607.28026)
+
+</div>
+</div>
+
+<div class='paper-box' data-tags='LLMs and Agents|CCF A'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/pub/mapd.png' alt="MAPD framework overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**From Proprietary to Open-Source: Bridging the Distribution Gap via Multi-Agent Protocol Distillation in Agentic Search**](https://arxiv.org/pdf/2607.24280)
+
+🧑‍💻 Junlin Liu\*#, Jiangwang Chen\*, Zixin Song\*, Shuaiyu Zhou\*, Chunji Lv, **Xingjian Wu**, Kailin Jiang, Jinyang Wu, Bohan Yu, Chenxi Zhou
+
+🏛️ Association for the Advancement of Artificial Intelligence Conference on Artificial Intelligence **(AAAI)**, 2027. <font color="red">CCF A</font>.
+
+[[Paper]](https://arxiv.org/pdf/2607.24280) \| [[Github]](https://github.com/AaronLiu0702/MAPD)
+
+</div>
+</div>
+
+<div class='paper-box' data-tags='Sequential Modeling|Generative Modeling|CCF A'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/pub/wrapflow.png' alt="WrapFlow architecture: continuous-time tokenization, query-based decoder, and flow-matching refinement" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**Enhancing Irregular Time Series Forecasting with Continuous-Time Modeling Framework**](https://arxiv.org/pdf/2607.28035)
+
+🧑‍💻 Tianen Shen, Zhengyu Li, Yutong Li, Xiangfei Qiu, **Xingjian Wu**, Bin Yang, Jilin Hu
+
+🏛️ Association for the Advancement of Artificial Intelligence Conference on Artificial Intelligence **(AAAI)**, 2027. <font color="red">CCF A</font>.
+
+[[Paper]](https://arxiv.org/pdf/2607.28035)
+
+</div>
+</div>
+
 <div class='paper-box' data-tags='Sequential Modeling|Benchmarking|AutoML|CCF A'><div class='paper-box-image'><div><div class="badge">VLDBJ 2026</div><img src='images/pub/tfb2.png' alt="TFB-2 framework: offline representation learning and ranker training, followed by online ensemble forecasting" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -412,20 +454,6 @@ arXiv preprint, 2026.
 </div>
 </div>
 
-<div class='paper-box' data-tags='LLMs and Agents|First/Co-first'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/pub/crpo.png' alt="CRPO algorithm pipeline" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[**Contrastive Reinforced Policy Optimization via Privileged Self-Distillation**](https://arxiv.org/pdf/2607.28026)
-
-🧑‍💻 **Xingjian Wu**\*, Junlin Liu\*, Xingchen Liu\*, Xuhang Zhu, Jianing Wang, Linsen Guo#, Xiaoyu Li, Xuezhi Cao, Xunliang Cai
-
-arXiv preprint, 2026.
-
-[[Paper]](https://arxiv.org/pdf/2607.28026)
-
-</div>
-</div>
-
 <div class='paper-box' data-tags='LLMs and Agents|Benchmarking|First/Co-first'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/pub/clawtrack.png' alt="ClawTrack evaluation overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -436,20 +464,6 @@ arXiv preprint, 2026.
 arXiv preprint, 2026.
 
 [[Paper]](https://arxiv.org/pdf/2607.28037)
-
-</div>
-</div>
-
-<div class='paper-box' data-tags='LLMs and Agents'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/pub/mapd.png' alt="MAPD framework overview" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[**From Proprietary to Open-Source: Bridging the Distribution Gap via Multi-Agent Protocol Distillation in Agentic Search**](https://arxiv.org/pdf/2607.24280)
-
-🧑‍💻 Junlin Liu\*#, Jiangwang Chen\*, Zixin Song\*, Shuaiyu Zhou\*, Chunji Lv, **Xingjian Wu**, Kailin Jiang, Jinyang Wu, Bohan Yu, Chenxi Zhou
-
-arXiv preprint, 2026.
-
-[[Paper]](https://arxiv.org/pdf/2607.24280) \| [[Github]](https://github.com/AaronLiu0702/MAPD)
 
 </div>
 </div>
