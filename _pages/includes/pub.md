@@ -7,6 +7,28 @@
 </div>
 
 <section class="publication-section" data-publication-section>
+<h2 id="technical-reports">Technical Reports</h2>
+
+<div class="publication-list" data-publication-list role="region" aria-labelledby="technical-reports" tabindex="0">
+
+<div class='paper-box' data-tags='LLMs and Agents'><div class='paper-box-image'><div><div class="badge">Tech Report</div><img src='images/pub/m4.png' alt="MiniMax-M4 agentic benchmark results and decoding throughput" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**MiniMax-M4: Scaling Model Intelligence Under Compute Constraints**](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf)
+
+🧑‍💻 MiniMax Team (Contributor: **Xingjian Wu**)
+
+🏛️ MiniMax Technical Report, 2026.
+
+[[Paper]](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf) \| [[Github]](https://github.com/MiniMax-AI/MiniMax-M4)
+
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="publication-section" data-publication-section>
 <h2 id="accepted-papers">Accepted Papers</h2>
 
 <div class="publication-list" data-publication-list role="region" aria-labelledby="accepted-papers" tabindex="0">
@@ -507,28 +529,6 @@ arXiv preprint, 2026.
 arXiv preprint, 2025.
 
 [[Paper]](https://arxiv.org/pdf/2509.22279)
-
-</div>
-</div>
-
-</div>
-</section>
-
-<section class="publication-section" data-publication-section>
-<h2 id="technical-reports">Technical Reports</h2>
-
-<div class="publication-list" data-publication-list role="region" aria-labelledby="technical-reports" tabindex="0">
-
-<div class='paper-box' data-tags='LLMs and Agents'><div class='paper-box-image'><div><div class="badge">Tech Report</div><img src='images/pub/m4.png' alt="MiniMax-M4 agentic benchmark results and decoding throughput" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[**MiniMax-M4: Scaling Model Intelligence Under Compute Constraints**](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf)
-
-🧑‍💻 MiniMax Team (Contributor: **Xingjian Wu**)
-
-🏛️ MiniMax Technical Report, 2026.
-
-[[Paper]](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf) \| [[Github]](https://github.com/MiniMax-AI/MiniMax-M4)
 
 </div>
 </div>
