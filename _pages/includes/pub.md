@@ -16,7 +16,7 @@
 
 [**MiniMax-M4: Scaling Model Intelligence Under Compute Constraints**](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf)
 
-🧑‍💻 MiniMax Team (Contributor: **Xingjian Wu**)
+🧑‍💻 MiniMax Team (contribute to post-training)
 
 🏛️ MiniMax Technical Report, 2026.
 
